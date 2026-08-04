@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**yadhuInG1thub/yadhuInG1thub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<h1 align = "center">Hi there 👋, Yadhu Nandan here!</h1>
+<!-- 
+  <h2 align = "center">A Digital Electronics Enthusiast✌️</h2>
 -->
+
+
+
+- 🔭 I’m currently working on **Task Scheduling Co-processor with cache prefetching**
+  
+- 🌱 I’m currently learning Advanced Computer Architecture and RTL2GDS flow
+  
+- 📫 How to reach me: Mail me at yadhunandankp05@gmail.com
+
